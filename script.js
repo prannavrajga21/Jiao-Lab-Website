@@ -52,18 +52,7 @@ const members = [
     photo: "images/members/yan.jpg",
     photoPosition: "50% center",
     photoZoom: 1.12
-  },
-  {
-    name: "Dr. He Kaining",
-    role: "Visiting Scholar",
-    focus: "Polyampholyte hydrogels and mycelium-based biomaterials.",
-    research:
-      "My research focuses on tough polyampholyte (PA) and living mycelium-based hydrogels, exploring their properties and applications in advanced materials and bioengineering.",
-    outside: "I enjoy reading novels and watching films.",
-    photo: "images/members/kaining-he.jpg",
-    photoPosition: "50% center",
-    photoZoom: 1.1
-  },
+  }
   {
     name: "Zhang Bin",
     role: "PhD Candidate",
