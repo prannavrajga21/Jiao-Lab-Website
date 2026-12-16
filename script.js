@@ -52,7 +52,7 @@ const members = [
     photo: "images/members/yan.jpg",
     photoPosition: "50% center",
     photoZoom: 1.12
-  }
+  },
   {
     name: "Zhang Bin",
     role: "PhD Candidate",
